@@ -1,1 +1,5 @@
-Welcome to the bili-shadowreplay wiki!
+常见问题：
+
+### 1. 启动无反应
+
+BSR 依赖 ffmpeg，正常情况下会自动进行下载，如果网络原因无法下载则会导致程序无法正常启动，你可以参考 [fmpeg-依赖的安装](wiki/ffmpeg-依赖的安装) 手动安装解决问题。
